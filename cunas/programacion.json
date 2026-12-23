@@ -87,6 +87,21 @@
       ]
     },
     {
+      "archivo": "hora-manana.mp3",
+      "nombre": "Saludo de la mañana",
+      "horas": "08:00-12:00"
+    },
+    {
+      "archivo": "hora-tarde.mp3",
+      "nombre": "Saludo de la tarde",
+      "horas": "12:00-18:00"
+    },
+    {
+      "archivo": "hora-noche.mp3",
+      "nombre": "Saludo de la noche",
+      "horas": "18:00-19:30"
+    },
+    {
       "archivo": "navidad-luces.mp3",
       "nombre": "Navidad: a prueba",
       "fechas": "12-01..12-25"
@@ -145,6 +160,25 @@
       "dias": [
         "vie"
       ]
+    },
+    {
+      "archivo": "dia2-sabado.mp3",
+      "nombre": "Sábado: ayudante",
+      "dias": [
+        "sab"
+      ]
+    },
+    {
+      "archivo": "dia2-domingo.mp3",
+      "nombre": "Domingo: en familia",
+      "dias": [
+        "dom"
+      ]
+    },
+    {
+      "archivo": "hora-temprano.mp3",
+      "nombre": "Temprano",
+      "horas": "08:00-10:00"
     }
   ]
 }
