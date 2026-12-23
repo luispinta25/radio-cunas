@@ -102,6 +102,20 @@
       "horas": "18:00-19:30"
     },
     {
+      "archivo": "clima-lluvia.mp3",
+      "nombre": "Lluvia",
+      "clima": [
+        "lluvia"
+      ]
+    },
+    {
+      "archivo": "clima-sol-pintura.mp3",
+      "nombre": "Sol: pintura",
+      "clima": [
+        "sol"
+      ]
+    },
+    {
       "archivo": "navidad-luces.mp3",
       "nombre": "Navidad: a prueba",
       "fechas": "12-01..12-25"
@@ -179,6 +193,26 @@
       "archivo": "hora-temprano.mp3",
       "nombre": "Temprano",
       "horas": "08:00-10:00"
+    },
+    {
+      "archivo": "hora-media-manana.mp3",
+      "nombre": "Media mañana",
+      "horas": "10:00-12:00"
+    },
+    {
+      "archivo": "hora-mediodia.mp3",
+      "nombre": "Mediodía",
+      "horas": "12:00-14:00"
+    },
+    {
+      "archivo": "hora-media-tarde.mp3",
+      "nombre": "Media tarde",
+      "horas": "14:00-18:00"
+    },
+    {
+      "archivo": "hora-salida.mp3",
+      "nombre": "Salida del trabajo",
+      "horas": "17:30-19:30"
     }
   ]
 }
