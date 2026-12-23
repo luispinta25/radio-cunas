@@ -587,6 +587,46 @@
       "nombre": "Página web (18:00-19:30)",
       "horas": "18:00-19:30",
       "prioridad": 15
+    },
+    {
+      "archivo": "aviso-ayuda.mp3",
+      "nombre": "Aviso de espera: general"
+    },
+    {
+      "archivo": "aviso-manana-1.mp3",
+      "nombre": "Aviso de espera: mañana 1"
+    },
+    {
+      "archivo": "aviso-manana-2.mp3",
+      "nombre": "Aviso de espera: mañana 2"
+    },
+    {
+      "archivo": "aviso-manana-3.mp3",
+      "nombre": "Aviso de espera: mañana 3"
+    },
+    {
+      "archivo": "aviso-noche-1.mp3",
+      "nombre": "Aviso de espera: noche 1"
+    },
+    {
+      "archivo": "aviso-noche-2.mp3",
+      "nombre": "Aviso de espera: noche 2"
+    },
+    {
+      "archivo": "aviso-tarde-1.mp3",
+      "nombre": "Aviso de espera: tarde 1"
+    },
+    {
+      "archivo": "aviso-tarde-2.mp3",
+      "nombre": "Aviso de espera: tarde 2"
+    },
+    {
+      "archivo": "aviso-tarde-3.mp3",
+      "nombre": "Aviso de espera: tarde 3"
+    },
+    {
+      "archivo": "aviso-tarde-4.mp3",
+      "nombre": "Aviso de espera: tarde 4"
     }
   ]
 }

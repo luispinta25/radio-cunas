@@ -63,3 +63,24 @@ Entre las cuñas cuyas reglas se cumplen, suena primero la de mayor prioridad qu
 | sin campo | Web, marca, agradecimiento y las originales |
 
 `web-franja-N.mp3` son copias de cuñas web, cada una con su horario de dos horas, para que la web se repita durante el día. Si corrige la cuña original, actualice también su copia.
+
+## Avisos de espera (botón de ayuda)
+
+Archivos `cunas/aviso-*.mp3`. Solo suenan cuando llega un aviso (radio 1.4.0 o posterior).
+La radio NO elige por la hora: el botón o el servidor debe enviar el nombre en `{"audio": "..."}`,
+según la hora de Ecuador y variando entre las opciones.
+
+| Hora | Archivos |
+|---|---|
+| Hasta las 12:00 | `aviso-manana-1.mp3` a `aviso-manana-3.mp3` |
+| 12:00 a 18:00 | `aviso-tarde-1.mp3` a `aviso-tarde-4.mp3` |
+| Desde las 18:00 | `aviso-noche-1.mp3`, `aviso-noche-2.mp3` |
+| Sin hora (por defecto y respaldo) | `aviso-ayuda.mp3` |
+
+Ejemplo para el botón:
+
+```js
+const h = Number(new Intl.DateTimeFormat("en-US", { hour: "numeric", hourCycle: "h23", timeZone: "America/Guayaquil" }).format(new Date()));
+const [franja, n] = h < 12 ? ["manana", 3] : h < 18 ? ["tarde", 4] : ["noche", 2];
+const audio = `aviso-${franja}-${1 + Math.floor(Math.random() * n)}.mp3`;
+```
