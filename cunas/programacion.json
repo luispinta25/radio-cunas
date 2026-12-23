@@ -137,6 +137,30 @@
       ]
     },
     {
+      "archivo": "cierre-viernes.mp3",
+      "nombre": "Cierre del viernes",
+      "horas": "19:10-19:30",
+      "dias": [
+        "vie"
+      ]
+    },
+    {
+      "archivo": "cierre-sabado.mp3",
+      "nombre": "Cierre del sábado",
+      "horas": "18:40-19:00",
+      "dias": [
+        "sab"
+      ]
+    },
+    {
+      "archivo": "cierre-domingo.mp3",
+      "nombre": "Cierre del domingo",
+      "horas": "17:40-18:00",
+      "dias": [
+        "dom"
+      ]
+    },
+    {
       "archivo": "clima-lluvia.mp3",
       "nombre": "Lluvia",
       "clima": [
@@ -181,6 +205,21 @@
       "archivo": "navidad-deseo.mp3",
       "nombre": "Navidad: deseo",
       "fechas": "12-01..12-25"
+    },
+    {
+      "archivo": "fin-balance.mp3",
+      "nombre": "Fin de año: la lista",
+      "fechas": "12-26..12-31"
+    },
+    {
+      "archivo": "fin-limpieza.mp3",
+      "nombre": "Fin de año: limpieza",
+      "fechas": "12-26..12-31"
+    },
+    {
+      "archivo": "fin-gracias-vecinos.mp3",
+      "nombre": "Fin de año: gracias",
+      "fechas": "12-26..12-31"
     },
     {
       "archivo": "lluvia-gotera.mp3",
