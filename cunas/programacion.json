@@ -107,6 +107,10 @@
       "nombre": "La pieza correcta"
     },
     {
+      "archivo": "marca-envios.mp3",
+      "nombre": "Envíos en Machachi"
+    },
+    {
       "archivo": "hora-manana.mp3",
       "nombre": "Saludo de la mañana",
       "horas": "08:00-12:00"
@@ -120,6 +124,17 @@
       "archivo": "hora-noche.mp3",
       "nombre": "Saludo de la noche",
       "horas": "18:00-19:30"
+    },
+    {
+      "archivo": "cierre-semana.mp3",
+      "nombre": "Cierre lunes a jueves",
+      "horas": "19:10-19:30",
+      "dias": [
+        "lun",
+        "mar",
+        "mie",
+        "jue"
+      ]
     },
     {
       "archivo": "clima-lluvia.mp3",
@@ -309,6 +324,22 @@
     {
       "archivo": "web-sin-fila.mp3",
       "nombre": "Web: pedido listo"
+    },
+    {
+      "archivo": "gracias-corto.mp3",
+      "nombre": "Gracias: vuelva"
+    },
+    {
+      "archivo": "gracias-obra.mp3",
+      "nombre": "Gracias: su obra"
+    },
+    {
+      "archivo": "gracias-recomiende.mp3",
+      "nombre": "Gracias: recomiende"
+    },
+    {
+      "archivo": "gracias-local.mp3",
+      "nombre": "Gracias: negocio local"
     }
   ]
 }
