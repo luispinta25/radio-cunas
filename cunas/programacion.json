@@ -38,6 +38,16 @@
       "fechas": "12-01..12-25"
     },
     {
+      "archivo": "temporada-fin-de-ano.mp3",
+      "nombre": "Fin de año",
+      "fechas": "12-26..12-31"
+    },
+    {
+      "archivo": "temporada-ano-renovado.mp3",
+      "nombre": "Año nuevo: renovado",
+      "fechas": "12-26..01-31"
+    },
+    {
       "archivo": "dia-lunes.mp3",
       "nombre": "Lunes",
       "dias": [
@@ -220,6 +230,26 @@
       "archivo": "fin-gracias-vecinos.mp3",
       "nombre": "Fin de año: gracias",
       "fechas": "12-26..12-31"
+    },
+    {
+      "archivo": "fin-seguridad.mp3",
+      "nombre": "Fin de año: cuidado",
+      "fechas": "12-26..12-31"
+    },
+    {
+      "archivo": "ano-feliz.mp3",
+      "nombre": "Año nuevo: saludo",
+      "fechas": "01-01..01-10"
+    },
+    {
+      "archivo": "ano-proposito.mp3",
+      "nombre": "Año nuevo: propósito",
+      "fechas": "12-26..01-31"
+    },
+    {
+      "archivo": "ano-obra.mp3",
+      "nombre": "Año nuevo: la obra",
+      "fechas": "12-26..01-31"
     },
     {
       "archivo": "lluvia-gotera.mp3",
