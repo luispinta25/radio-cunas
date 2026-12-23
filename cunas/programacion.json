@@ -80,6 +80,13 @@
       ]
     },
     {
+      "archivo": "dia-domingo.mp3",
+      "nombre": "Domingo",
+      "dias": [
+        "dom"
+      ]
+    },
+    {
       "archivo": "navidad-luces.mp3",
       "nombre": "Navidad: a prueba",
       "fechas": "12-01..12-25"
@@ -103,6 +110,41 @@
       "archivo": "navidad-deseo.mp3",
       "nombre": "Navidad: deseo",
       "fechas": "12-01..12-25"
+    },
+    {
+      "archivo": "dia2-lunes.mp3",
+      "nombre": "Lunes: fin de semana",
+      "dias": [
+        "lun"
+      ]
+    },
+    {
+      "archivo": "dia2-martes.mp3",
+      "nombre": "Martes: tornillo",
+      "dias": [
+        "mar"
+      ]
+    },
+    {
+      "archivo": "dia2-miercoles.mp3",
+      "nombre": "Miércoles: luz",
+      "dias": [
+        "mie"
+      ]
+    },
+    {
+      "archivo": "dia2-jueves.mp3",
+      "nombre": "Jueves: pintar",
+      "dias": [
+        "jue"
+      ]
+    },
+    {
+      "archivo": "dia2-viernes.mp3",
+      "nombre": "Viernes: pedido",
+      "dias": [
+        "vie"
+      ]
     }
   ]
 }
