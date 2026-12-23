@@ -1,0 +1,66 @@
+{
+  "cunas": [
+    {
+      "archivo": "ferri-h1.mp3",
+      "nombre": "¿Ya se acordó de todo?"
+    },
+    {
+      "archivo": "ferri-h2.mp3",
+      "nombre": "¿Le falta algo para su obra?"
+    },
+    {
+      "archivo": "ferri-h3.mp3",
+      "nombre": "Ya que está aquí"
+    },
+    {
+      "archivo": "ferri-m1.mp3",
+      "nombre": "Antes de irse"
+    },
+    {
+      "archivo": "ferri-m2.mp3",
+      "nombre": "Mallas y cadenas"
+    },
+    {
+      "archivo": "ferri-m3.mp3",
+      "nombre": "Consejo de vecina"
+    },
+    {
+      "archivo": "ferri-d1.mp3",
+      "nombre": "Diálogo: la cerradura"
+    },
+    {
+      "archivo": "ferri-d2.mp3",
+      "nombre": "Diálogo: los cables"
+    },
+    {
+      "archivo": "temporada-navidad.mp3",
+      "nombre": "Navidad",
+      "fechas": "12-01..12-25"
+    },
+    {
+      "archivo": "navidad-luces.mp3",
+      "nombre": "Navidad: a prueba",
+      "fechas": "12-01..12-25"
+    },
+    {
+      "archivo": "navidad-anfitrion.mp3",
+      "nombre": "Navidad: visitas",
+      "fechas": "12-01..12-25"
+    },
+    {
+      "archivo": "navidad-pesebre.mp3",
+      "nombre": "Navidad: pesebre",
+      "fechas": "12-01..12-25"
+    },
+    {
+      "archivo": "navidad-regalo.mp3",
+      "nombre": "Navidad: regalo útil",
+      "fechas": "12-01..12-25"
+    },
+    {
+      "archivo": "navidad-deseo.mp3",
+      "nombre": "Navidad: deseo",
+      "fechas": "12-01..12-25"
+    }
+  ]
+}
