@@ -38,6 +38,48 @@
       "fechas": "12-01..12-25"
     },
     {
+      "archivo": "dia-lunes.mp3",
+      "nombre": "Lunes",
+      "dias": [
+        "lun"
+      ]
+    },
+    {
+      "archivo": "dia-martes.mp3",
+      "nombre": "Martes",
+      "dias": [
+        "mar"
+      ]
+    },
+    {
+      "archivo": "dia-miercoles.mp3",
+      "nombre": "Miércoles",
+      "dias": [
+        "mie"
+      ]
+    },
+    {
+      "archivo": "dia-jueves.mp3",
+      "nombre": "Jueves",
+      "dias": [
+        "jue"
+      ]
+    },
+    {
+      "archivo": "dia-viernes.mp3",
+      "nombre": "Viernes",
+      "dias": [
+        "vie"
+      ]
+    },
+    {
+      "archivo": "dia-sabado.mp3",
+      "nombre": "Sábado",
+      "dias": [
+        "sab"
+      ]
+    },
+    {
       "archivo": "navidad-luces.mp3",
       "nombre": "Navidad: a prueba",
       "fechas": "12-01..12-25"
