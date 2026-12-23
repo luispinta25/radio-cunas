@@ -116,6 +116,13 @@
       ]
     },
     {
+      "archivo": "clima-nublado-hogar.mp3",
+      "nombre": "Nublado: hogar",
+      "clima": [
+        "nublado"
+      ]
+    },
+    {
       "archivo": "navidad-luces.mp3",
       "nombre": "Navidad: a prueba",
       "fechas": "12-01..12-25"
@@ -139,6 +146,41 @@
       "archivo": "navidad-deseo.mp3",
       "nombre": "Navidad: deseo",
       "fechas": "12-01..12-25"
+    },
+    {
+      "archivo": "lluvia-gotera.mp3",
+      "nombre": "Lluvia: humedad",
+      "clima": [
+        "lluvia"
+      ]
+    },
+    {
+      "archivo": "lluvia-moto.mp3",
+      "nombre": "Lluvia: moto",
+      "clima": [
+        "lluvia"
+      ]
+    },
+    {
+      "archivo": "lluvia-sifon.mp3",
+      "nombre": "Lluvia: desagües",
+      "clima": [
+        "lluvia"
+      ]
+    },
+    {
+      "archivo": "sol-jardin.mp3",
+      "nombre": "Sol: jardín",
+      "clima": [
+        "sol"
+      ]
+    },
+    {
+      "archivo": "sol-trabajo.mp3",
+      "nombre": "Sol: protéjase",
+      "clima": [
+        "sol"
+      ]
     },
     {
       "archivo": "dia2-lunes.mp3",
