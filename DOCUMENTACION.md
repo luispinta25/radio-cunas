@@ -84,3 +84,8 @@ const h = Number(new Intl.DateTimeFormat("en-US", { hour: "numeric", hourCycle: 
 const [franja, n] = h < 12 ? ["manana", 3] : h < 18 ? ["tarde", 4] : ["noche", 2];
 const audio = `aviso-${franja}-${1 + Math.floor(Math.random() * n)}.mp3`;
 ```
+
+## Saludos de bienvenida (sensor de entrada)
+
+`cunas/aviso-bienvenida-<franja>-<n>.mp3`: `manana` 1 a 7, `tarde` 1 a 8, `noche` 1 a 5.
+Se envían igual que los avisos, con `{"audio": "..."}`. El sensor elige la franja por la hora y el número al azar.

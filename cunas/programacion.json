@@ -627,6 +627,86 @@
     {
       "archivo": "aviso-tarde-4.mp3",
       "nombre": "Aviso de espera: tarde 4"
+    },
+    {
+      "archivo": "aviso-bienvenida-manana-1.mp3",
+      "nombre": "Bienvenida: mañana 1"
+    },
+    {
+      "archivo": "aviso-bienvenida-manana-2.mp3",
+      "nombre": "Bienvenida: mañana 2"
+    },
+    {
+      "archivo": "aviso-bienvenida-manana-3.mp3",
+      "nombre": "Bienvenida: mañana 3"
+    },
+    {
+      "archivo": "aviso-bienvenida-manana-4.mp3",
+      "nombre": "Bienvenida: mañana 4"
+    },
+    {
+      "archivo": "aviso-bienvenida-manana-5.mp3",
+      "nombre": "Bienvenida: mañana 5"
+    },
+    {
+      "archivo": "aviso-bienvenida-manana-6.mp3",
+      "nombre": "Bienvenida: mañana 6"
+    },
+    {
+      "archivo": "aviso-bienvenida-manana-7.mp3",
+      "nombre": "Bienvenida: mañana 7"
+    },
+    {
+      "archivo": "aviso-bienvenida-noche-1.mp3",
+      "nombre": "Bienvenida: noche 1"
+    },
+    {
+      "archivo": "aviso-bienvenida-noche-2.mp3",
+      "nombre": "Bienvenida: noche 2"
+    },
+    {
+      "archivo": "aviso-bienvenida-noche-3.mp3",
+      "nombre": "Bienvenida: noche 3"
+    },
+    {
+      "archivo": "aviso-bienvenida-noche-4.mp3",
+      "nombre": "Bienvenida: noche 4"
+    },
+    {
+      "archivo": "aviso-bienvenida-noche-5.mp3",
+      "nombre": "Bienvenida: noche 5"
+    },
+    {
+      "archivo": "aviso-bienvenida-tarde-1.mp3",
+      "nombre": "Bienvenida: tarde 1"
+    },
+    {
+      "archivo": "aviso-bienvenida-tarde-2.mp3",
+      "nombre": "Bienvenida: tarde 2"
+    },
+    {
+      "archivo": "aviso-bienvenida-tarde-3.mp3",
+      "nombre": "Bienvenida: tarde 3"
+    },
+    {
+      "archivo": "aviso-bienvenida-tarde-4.mp3",
+      "nombre": "Bienvenida: tarde 4"
+    },
+    {
+      "archivo": "aviso-bienvenida-tarde-5.mp3",
+      "nombre": "Bienvenida: tarde 5"
+    },
+    {
+      "archivo": "aviso-bienvenida-tarde-6.mp3",
+      "nombre": "Bienvenida: tarde 6"
+    },
+    {
+      "archivo": "aviso-bienvenida-tarde-7.mp3",
+      "nombre": "Bienvenida: tarde 7"
+    },
+    {
+      "archivo": "aviso-bienvenida-tarde-8.mp3",
+      "nombre": "Bienvenida: tarde 8"
     }
   ]
 }
