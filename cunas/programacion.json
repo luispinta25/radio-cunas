@@ -48,6 +48,21 @@
       "fechas": "12-26..01-31"
     },
     {
+      "archivo": "temporada-ano-color.mp3",
+      "nombre": "Año nuevo: color",
+      "fechas": "12-26..01-31"
+    },
+    {
+      "archivo": "temporada-ano-seguridad.mp3",
+      "nombre": "Año nuevo: seguridad",
+      "fechas": "12-26..01-31"
+    },
+    {
+      "archivo": "temporada-ano-pendientes.mp3",
+      "nombre": "Año nuevo: pendientes",
+      "fechas": "12-26..01-31"
+    },
+    {
       "archivo": "dia-lunes.mp3",
       "nombre": "Lunes",
       "dias": [
