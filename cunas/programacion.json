@@ -424,6 +424,31 @@
     {
       "archivo": "gracias-local.mp3",
       "nombre": "Gracias: negocio local"
+    },
+    {
+      "archivo": "horario-finde-juevesviernes.mp3",
+      "nombre": "Este fin de semana atendemos",
+      "dias": [
+        "jue",
+        "vie"
+      ]
+    },
+    {
+      "archivo": "horario-finde-planes.mp3",
+      "nombre": "Fin de semana: planes",
+      "dias": [
+        "jue",
+        "vie"
+      ]
+    },
+    {
+      "archivo": "horario-finde-semana.mp3",
+      "nombre": "También fines de semana",
+      "dias": [
+        "lun",
+        "mar",
+        "mie"
+      ]
     }
   ]
 }
