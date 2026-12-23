@@ -53,10 +53,13 @@ Entre las cuñas cuyas reglas se cumplen, suena primero la de mayor prioridad qu
 
 | Prioridad | Cuñas |
 |---|---|
-| 10 | Cierres |
-| 5 | Saludos por hora |
-| 4 | Aviso de que no cerramos al almuerzo |
-| 3 | Navidad |
-| 2 | Clima |
-| 1 | Día de la semana y demás temporadas |
+| 100 | Cierres |
+| 50 | Saludos por hora |
+| 40 | Aviso de que no cerramos al almuerzo |
+| 30 | Navidad |
+| 20 | Clima |
+| 15 | Página web por franjas (`web-franja-1` a `6`) |
+| 10 | Día de la semana y demás temporadas |
 | sin campo | Web, marca, agradecimiento y las originales |
+
+`web-franja-N.mp3` son copias de cuñas web, cada una con su horario de dos horas, para que la web se repita durante el día. Si corrige la cuña original, actualice también su copia.

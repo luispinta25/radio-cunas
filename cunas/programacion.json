@@ -36,37 +36,37 @@
       "archivo": "temporada-navidad.mp3",
       "nombre": "Navidad",
       "fechas": "12-01..12-25",
-      "prioridad": 3
+      "prioridad": 30
     },
     {
       "archivo": "temporada-fin-de-ano.mp3",
       "nombre": "Fin de año",
       "fechas": "12-26..12-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "temporada-ano-renovado.mp3",
       "nombre": "Año nuevo: renovado",
       "fechas": "12-26..01-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "temporada-ano-color.mp3",
       "nombre": "Año nuevo: color",
       "fechas": "12-26..01-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "temporada-ano-seguridad.mp3",
       "nombre": "Año nuevo: seguridad",
       "fechas": "12-26..01-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "temporada-ano-pendientes.mp3",
       "nombre": "Año nuevo: pendientes",
       "fechas": "12-26..01-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia-lunes.mp3",
@@ -74,7 +74,7 @@
       "dias": [
         "lun"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia-martes.mp3",
@@ -82,7 +82,7 @@
       "dias": [
         "mar"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia-miercoles.mp3",
@@ -90,7 +90,7 @@
       "dias": [
         "mie"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia-jueves.mp3",
@@ -98,7 +98,7 @@
       "dias": [
         "jue"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia-viernes.mp3",
@@ -106,7 +106,7 @@
       "dias": [
         "vie"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia-sabado.mp3",
@@ -114,7 +114,7 @@
       "dias": [
         "sab"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia-domingo.mp3",
@@ -122,7 +122,7 @@
       "dias": [
         "dom"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "marca-gracias.mp3",
@@ -152,19 +152,19 @@
       "archivo": "hora-manana.mp3",
       "nombre": "Saludo de la mañana",
       "horas": "08:00-12:00",
-      "prioridad": 5
+      "prioridad": 50
     },
     {
       "archivo": "hora-tarde.mp3",
       "nombre": "Saludo de la tarde",
       "horas": "12:00-18:00",
-      "prioridad": 5
+      "prioridad": 50
     },
     {
       "archivo": "hora-noche.mp3",
       "nombre": "Saludo de la noche",
       "horas": "18:00-19:30",
-      "prioridad": 5
+      "prioridad": 50
     },
     {
       "archivo": "cierre-semana.mp3",
@@ -176,7 +176,7 @@
         "mie",
         "jue"
       ],
-      "prioridad": 10
+      "prioridad": 100
     },
     {
       "archivo": "cierre-viernes.mp3",
@@ -185,7 +185,7 @@
       "dias": [
         "vie"
       ],
-      "prioridad": 10
+      "prioridad": 100
     },
     {
       "archivo": "cierre-sabado.mp3",
@@ -194,7 +194,7 @@
       "dias": [
         "sab"
       ],
-      "prioridad": 10
+      "prioridad": 100
     },
     {
       "archivo": "cierre-domingo.mp3",
@@ -203,7 +203,7 @@
       "dias": [
         "dom"
       ],
-      "prioridad": 10
+      "prioridad": 100
     },
     {
       "archivo": "clima-lluvia.mp3",
@@ -211,7 +211,7 @@
       "clima": [
         "lluvia"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "clima-sol-pintura.mp3",
@@ -219,7 +219,7 @@
       "clima": [
         "sol"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "clima-nublado-hogar.mp3",
@@ -227,79 +227,79 @@
       "clima": [
         "nublado"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "navidad-luces.mp3",
       "nombre": "Navidad: a prueba",
       "fechas": "12-01..12-25",
-      "prioridad": 3
+      "prioridad": 30
     },
     {
       "archivo": "navidad-anfitrion.mp3",
       "nombre": "Navidad: visitas",
       "fechas": "12-01..12-25",
-      "prioridad": 3
+      "prioridad": 30
     },
     {
       "archivo": "navidad-pesebre.mp3",
       "nombre": "Navidad: pesebre",
       "fechas": "12-01..12-25",
-      "prioridad": 3
+      "prioridad": 30
     },
     {
       "archivo": "navidad-regalo.mp3",
       "nombre": "Navidad: regalo útil",
       "fechas": "12-01..12-25",
-      "prioridad": 3
+      "prioridad": 30
     },
     {
       "archivo": "navidad-deseo.mp3",
       "nombre": "Navidad: deseo",
       "fechas": "12-01..12-25",
-      "prioridad": 3
+      "prioridad": 30
     },
     {
       "archivo": "fin-balance.mp3",
       "nombre": "Fin de año: la lista",
       "fechas": "12-26..12-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "fin-limpieza.mp3",
       "nombre": "Fin de año: limpieza",
       "fechas": "12-26..12-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "fin-gracias-vecinos.mp3",
       "nombre": "Fin de año: gracias",
       "fechas": "12-26..12-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "fin-seguridad.mp3",
       "nombre": "Fin de año: cuidado",
       "fechas": "12-26..12-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "ano-feliz.mp3",
       "nombre": "Año nuevo: saludo",
       "fechas": "01-01..01-10",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "ano-proposito.mp3",
       "nombre": "Año nuevo: propósito",
       "fechas": "12-26..01-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "ano-obra.mp3",
       "nombre": "Año nuevo: la obra",
       "fechas": "12-26..01-31",
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "lluvia-gotera.mp3",
@@ -307,7 +307,7 @@
       "clima": [
         "lluvia"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "lluvia-moto.mp3",
@@ -315,7 +315,7 @@
       "clima": [
         "lluvia"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "lluvia-sifon.mp3",
@@ -323,7 +323,7 @@
       "clima": [
         "lluvia"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "sol-jardin.mp3",
@@ -331,7 +331,7 @@
       "clima": [
         "sol"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "sol-trabajo.mp3",
@@ -339,7 +339,7 @@
       "clima": [
         "sol"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "nublado-pendientes.mp3",
@@ -347,7 +347,7 @@
       "clima": [
         "nublado"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "nublado-luz.mp3",
@@ -355,7 +355,7 @@
       "clima": [
         "nublado"
       ],
-      "prioridad": 2
+      "prioridad": 20
     },
     {
       "archivo": "dia2-lunes.mp3",
@@ -363,7 +363,7 @@
       "dias": [
         "lun"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia2-martes.mp3",
@@ -371,7 +371,7 @@
       "dias": [
         "mar"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia2-miercoles.mp3",
@@ -379,7 +379,7 @@
       "dias": [
         "mie"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia2-jueves.mp3",
@@ -387,7 +387,7 @@
       "dias": [
         "jue"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia2-viernes.mp3",
@@ -395,7 +395,7 @@
       "dias": [
         "vie"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia2-sabado.mp3",
@@ -403,7 +403,7 @@
       "dias": [
         "sab"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "dia2-domingo.mp3",
@@ -411,37 +411,37 @@
       "dias": [
         "dom"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "hora-temprano.mp3",
       "nombre": "Temprano",
       "horas": "08:00-10:00",
-      "prioridad": 5
+      "prioridad": 50
     },
     {
       "archivo": "hora-media-manana.mp3",
       "nombre": "Media mañana",
       "horas": "10:00-12:00",
-      "prioridad": 5
+      "prioridad": 50
     },
     {
       "archivo": "hora-mediodia.mp3",
       "nombre": "Mediodía",
       "horas": "12:00-14:00",
-      "prioridad": 5
+      "prioridad": 50
     },
     {
       "archivo": "hora-media-tarde.mp3",
       "nombre": "Media tarde",
       "horas": "14:00-18:00",
-      "prioridad": 5
+      "prioridad": 50
     },
     {
       "archivo": "hora-salida.mp3",
       "nombre": "Salida del trabajo",
       "horas": "17:30-19:30",
-      "prioridad": 5
+      "prioridad": 50
     },
     {
       "archivo": "web-pasos.mp3",
@@ -486,7 +486,7 @@
         "jue",
         "vie"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "horario-finde-planes.mp3",
@@ -495,7 +495,7 @@
         "jue",
         "vie"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "horario-finde-semana.mp3",
@@ -505,7 +505,7 @@
         "mar",
         "mie"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "horario-feriados.mp3",
@@ -517,19 +517,19 @@
         "jue",
         "vie"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "horario-almuerzo.mp3",
       "nombre": "No cerramos al almuerzo",
       "horas": "10:00-14:00",
-      "prioridad": 4
+      "prioridad": 40
     },
     {
       "archivo": "horario-corrido.mp3",
       "nombre": "Horario corrido",
       "horas": "12:00-14:00",
-      "prioridad": 4
+      "prioridad": 40
     },
     {
       "archivo": "horario-domingo.mp3",
@@ -537,7 +537,7 @@
       "dias": [
         "dom"
       ],
-      "prioridad": 1
+      "prioridad": 10
     },
     {
       "archivo": "horario-todos-los-dias.mp3",
@@ -550,7 +550,43 @@
         "vie",
         "sab"
       ],
-      "prioridad": 1
+      "prioridad": 10
+    },
+    {
+      "archivo": "web-franja-1.mp3",
+      "nombre": "Página web (08:00-10:00)",
+      "horas": "08:00-10:00",
+      "prioridad": 15
+    },
+    {
+      "archivo": "web-franja-2.mp3",
+      "nombre": "Página web (10:00-12:00)",
+      "horas": "10:00-12:00",
+      "prioridad": 15
+    },
+    {
+      "archivo": "web-franja-3.mp3",
+      "nombre": "Página web (12:00-14:00)",
+      "horas": "12:00-14:00",
+      "prioridad": 15
+    },
+    {
+      "archivo": "web-franja-4.mp3",
+      "nombre": "Página web (14:00-16:00)",
+      "horas": "14:00-16:00",
+      "prioridad": 15
+    },
+    {
+      "archivo": "web-franja-5.mp3",
+      "nombre": "Página web (16:00-18:00)",
+      "horas": "16:00-18:00",
+      "prioridad": 15
+    },
+    {
+      "archivo": "web-franja-6.mp3",
+      "nombre": "Página web (18:00-19:30)",
+      "horas": "18:00-19:30",
+      "prioridad": 15
     }
   ]
 }
