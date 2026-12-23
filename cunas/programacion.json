@@ -87,6 +87,26 @@
       ]
     },
     {
+      "archivo": "marca-gracias.mp3",
+      "nombre": "Gracias por su visita"
+    },
+    {
+      "archivo": "marca-gracias-envio.mp3",
+      "nombre": "Gracias y envíos"
+    },
+    {
+      "archivo": "marca-web.mp3",
+      "nombre": "Visite ferrisoluciones.com"
+    },
+    {
+      "archivo": "marca-whatsapp.mp3",
+      "nombre": "Consulte por WhatsApp"
+    },
+    {
+      "archivo": "marca-asesoria.mp3",
+      "nombre": "La pieza correcta"
+    },
+    {
       "archivo": "hora-manana.mp3",
       "nombre": "Saludo de la mañana",
       "horas": "08:00-12:00"
@@ -285,6 +305,10 @@
     {
       "archivo": "web-nombre.mp3",
       "nombre": "Web: buscar"
+    },
+    {
+      "archivo": "web-sin-fila.mp3",
+      "nombre": "Web: pedido listo"
     }
   ]
 }
