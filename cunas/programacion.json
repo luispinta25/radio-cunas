@@ -449,6 +449,46 @@
         "mar",
         "mie"
       ]
+    },
+    {
+      "archivo": "horario-feriados.mp3",
+      "nombre": "Fines de semana y feriados",
+      "dias": [
+        "lun",
+        "mar",
+        "mie",
+        "jue",
+        "vie"
+      ]
+    },
+    {
+      "archivo": "horario-almuerzo.mp3",
+      "nombre": "No cerramos al almuerzo",
+      "horas": "10:00-14:00"
+    },
+    {
+      "archivo": "horario-corrido.mp3",
+      "nombre": "Horario corrido",
+      "horas": "12:00-14:00"
+    },
+    {
+      "archivo": "horario-domingo.mp3",
+      "nombre": "Domingo: atendemos todos los días",
+      "dias": [
+        "dom"
+      ]
+    },
+    {
+      "archivo": "horario-todos-los-dias.mp3",
+      "nombre": "Atendemos todos los días",
+      "dias": [
+        "lun",
+        "mar",
+        "mie",
+        "jue",
+        "vie",
+        "sab"
+      ]
     }
   ]
 }
