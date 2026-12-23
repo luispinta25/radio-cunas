@@ -5,7 +5,7 @@ Para quien mantenga la radio en la computadora de la ferretería (persona o agen
 ## Cómo está armado este repositorio
 
 - `cunas/*.mp3`: un archivo por cuña. La radio lee la carpeta al abrir y cada 15 minutos.
-- `cunas/programacion.json`: nombre visible y reglas de cada cuña. Las reglas requieren la radio **1.2.0** (ya instalada).
+- `cunas/programacion.json`: nombre visible y reglas de cada cuña. Las reglas requieren la radio 1.2.0 o superior; la prioridad, la **1.3.0** (instalada).
 - Un audio sin entrada en el JSON suena a toda hora. Suba siempre audio y regla en el mismo commit.
 
 ## Cambiar la programación (sin compilar nada)
@@ -20,6 +20,7 @@ Edite `cunas/programacion.json` y haga commit. No hace falta tocar la radio.
 | `dias` | lista: `lun mar mie jue vie sab dom` | `["sab","dom"]` |
 | `fechas` | `"MM-DD..MM-DD"`, incluye ambos días, puede cruzar el año | `"12-26..01-31"` |
 | `clima` | lista: `lluvia`, `sol`, `nublado` | `["lluvia"]` |
+| `prioridad` | entero mayor que 0 | `10` |
 
 - Con varias reglas, deben cumplirse todas.
 - Un `horas` o `fechas` mal escrito hace que la cuña no suene.
@@ -46,16 +47,16 @@ Los `ferri-*.mp3` son las 8 cuñas originales: no renombrarlas.
 - Envíos dentro de Machachi por Flash o en carrera, con costo según el transporte.
 - Los guiones y los scripts de generación están en el Mac del dueño (`FerriRadio/cunas-v3/`).
 
-## Para el agente de la radio: si hay que compilar
+## Prioridad en uso (radio 1.3.0)
 
-El código de la 1.2.0 no está en el Mac donde se hicieron las cuñas, así que aquí no se describe su interior. Revise el código antes de cambiar algo.
+Entre las cuñas cuyas reglas se cumplen, suena primero la de mayor prioridad que aún no sonó en su ventana (o en el día); después sigue el turno normal.
 
-Mejora recomendada: **prioridad**. Hoy una regla limita cuándo suena una cuña, pero no le da preferencia: se turna con todas las demás. Con muchas cuñas activas, un cierre (ventana de 20 minutos) o un saludo por hora puede no llegar a sonar.
-
-Propuesta:
-
-1. Admitir en el JSON un campo opcional `"prioridad"` (entero; sin campo = 0).
-2. Al elegir la siguiente cuña entre las que cumplen sus reglas, poner primero la de mayor prioridad que aún no sonó dentro de su ventana; después, el turno normal.
-3. Ignorar el campo si no es un número, para no romper archivos anteriores.
-4. Probar con: un cierre a las 19:10, una cuña de clima y veinte cuñas sin regla.
-5. Publicar como versión nueva y actualizar este documento.
+| Prioridad | Cuñas |
+|---|---|
+| 10 | Cierres |
+| 5 | Saludos por hora |
+| 4 | Aviso de que no cerramos al almuerzo |
+| 3 | Navidad |
+| 2 | Clima |
+| 1 | Día de la semana y demás temporadas |
+| sin campo | Web, marca, agradecimiento y las originales |
